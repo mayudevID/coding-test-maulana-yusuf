@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="login_blue">#1667C5</color>
+    <color name="login_blue_dark">#104E9B</color>
+    <color name="login_header_secondary">#DCEBFF</color>
+    <color name="login_page_background">#F2F6FC</color>
+    <color name="login_text_primary">#172B4D</color>
+    <color name="login_text_hint">#71819A</color>
+    <color name="login_input_background">#F6F9FD</color>
+    <color name="login_input_border">#DCE5F0</color>
+    <color name="login_button_ripple">#33FFFFFF</color>
+    <color name="dashboard_background">#F5F8FC</color>
+    <color name="dashboard_blue">#1769C2</color>
+    <color name="dashboard_ink">#172B4D</color>
+    <color name="dashboard_muted">#71819A</color>
+    <color name="dashboard_card_stroke">#E8EEF5</color>
+    <color name="dashboard_banner_subtitle">#D7E9FF</color>
+</resources>

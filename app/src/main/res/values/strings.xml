@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Coding Test</string>
+    <string name="memuat">Memuat...</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="masuk">Masuk</string>
+    <string name="bt">BT</string>
+    <string name="selamat_datang">Selamat datang!</string>
+    <string name="masuk_untuk_melanjutkan">Masuk untuk melanjutkan</string>
+    <string name="akun_anda">Akun Anda</string>
+    <string name="offline">Offline</string>
+    <string name="article_count">%1$d artikel</string>
+    <string name="post_number">ARTIKEL %1$02d</string>
+    <string name="post_image_description">Gambar untuk artikel: %1$s</string>
+    <string name="tambah_bookmark">Tambahkan ke bookmark</string>
+    <string name="hapus_bookmark">Hapus dari bookmark</string>
+    <string name="hello">Halo!</string>
+    <string name="hello_username">Halo, %1$s!</string>
+    <string name="sedang_memuat_artikel">Sedang memuat artikel...</string>
+    <string name="artikel_belum_dapat_dimuat_periksa_koneksi_lalu_coba_lagi">Artikel belum dapat dimuat. Periksa koneksi lalu coba lagi.</string>
+    <string name="coba_lagi">Coba lagi</string>
+    <string name="buka_bookmark">Tampilkan bookmark</string>
+    <string name="tampilkan_artikel">Tampilkan artikel</string>
+    <string name="logout">Keluar</string>
+    <string name="bookmark_title">Bookmark</string>
+    <string name="bookmark_kosong">Belum ada post yang dibookmark.</string>
+    <string name="memuat_bookmark">Memuat bookmark...</string>
+</resources>
